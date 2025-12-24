@@ -1,0 +1,329 @@
+{
+	"version": "1.0.0",
+	"macros": {
+		"agaricus_cap_macro": {
+			"prettyName": "Agaricus Cap Macro",
+			"aliases": [],
+			"category": "riftqol",
+			"discoveryId": 0,
+			"added": 1766569517031
+		},
+		"alchemy": {
+			"prettyName": "Alchemy",
+			"aliases": [],
+			"category": "alchemy",
+			"discoveryId": 1,
+			"added": 1766569520751
+		},
+		"alchemy_bottle_filler": {
+			"prettyName": "Alchemy - Bottle Filler",
+			"aliases": [],
+			"category": "alchemy",
+			"discoveryId": 2,
+			"added": 1766569523724
+		},
+		"farming_auto_visitors": {
+			"prettyName": "Auto Visitors",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 3,
+			"added": 1766569536461
+		},
+		"farming_autobuilder": {
+			"prettyName": "AutoBuilder",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 4,
+			"added": 1766569550573
+		},
+		"bazaar_unlocker_macro": {
+			"prettyName": "Bazaar Unlocker Macro",
+			"aliases": [],
+			"category": "qol",
+			"discoveryId": 5,
+			"added": 1766569562242
+		},
+		"beach_ball_macro": {
+			"prettyName": "Beach Ball Macro",
+			"aliases": [],
+			"category": "carnival",
+			"discoveryId": 6,
+			"added": 1766569570415
+		},
+		"blockminer": {
+			"prettyName": "BlockMiner",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 7,
+			"added": 1766569578068
+		},
+		"chum_macro": {
+			"prettyName": "Chum Macro",
+			"aliases": [],
+			"category": "dev",
+			"discoveryId": 8,
+			"added": 1766569647614
+		},
+		"combatmacro": {
+			"prettyName": "CombatMacro",
+			"aliases": [],
+			"category": "combat",
+			"discoveryId": 9,
+			"added": 1766569652008
+		},
+		"commissions_macro": {
+			"prettyName": "Commissions Macro",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 10,
+			"added": 1766569655830
+		},
+		"crux_macro": {
+			"prettyName": "Crux Macro",
+			"aliases": [],
+			"category": "riftqol",
+			"discoveryId": 11,
+			"added": 1766569659901
+		},
+		"dianamacro": {
+			"prettyName": "DianaMacro",
+			"aliases": [],
+			"category": "combat",
+			"discoveryId": 12,
+			"added": 1766569666641
+		},
+		"farming_macro_classic_mushroom": {
+			"prettyName": "Farming Macro - Classic Mushroom",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 13,
+			"added": 1766569670485
+		},
+		"farming_macro_compact_pumpkin_melon": {
+			"prettyName": "Farming Macro - Compact Pumpkin/Melon",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 14,
+			"added": 1766569675745
+		},
+		"farming_macro_forward_cocoa": {
+			"prettyName": "Farming Macro - Forward Cocoa",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 15,
+			"added": 1766569679052
+		},
+		"farming_macro_preset_pumpkin_melon": {
+			"prettyName": "Farming Macro - Preset Pumpkin/Melon",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 16,
+			"added": 1766569681984
+		},
+		"farming_macro_s_shape_crops_wart": {
+			"prettyName": "Farming Macro - S-Shape Crops/Wart",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 17,
+			"added": 1766569684779
+		},
+		"farming_macro_s_shape_sugar_cane": {
+			"prettyName": "Farming Macro - S-Shape Sugar Cane",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 18,
+			"added": 1766569687354
+		},
+		"farming_macro_vertical_crops_wart": {
+			"prettyName": "Farming Macro - Vertical Crops/Wart",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 19,
+			"added": 1766569689259
+		},
+		"fill_chest": {
+			"prettyName": "Fill Chest",
+			"aliases": [],
+			"category": "other",
+			"discoveryId": 20,
+			"added": 1766569747119
+		},
+		"fishing": {
+			"prettyName": "Fishing",
+			"aliases": [],
+			"category": "fishing",
+			"discoveryId": 21,
+			"added": 1766569751354
+		},
+		"gemstone_macro": {
+			"prettyName": "Gemstone Macro",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 22,
+			"added": 1766569755964
+		},
+		"glacite_commissions_macro": {
+			"prettyName": "Glacite Commissions Macro",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 23,
+			"added": 1766569758580
+		},
+		"island_foraging": {
+			"prettyName": "Island Foraging",
+			"aliases": [],
+			"category": "foraging",
+			"discoveryId": 24,
+			"added": 1766569762342
+		},
+		"mithril_macro": {
+			"prettyName": "Mithril Macro",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 25,
+			"added": 1766569765351
+		},
+		"mushroom_macro": {
+			"prettyName": "Mushroom Macro",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 26,
+			"added": 1766569797695
+		},
+		"park_foraging": {
+			"prettyName": "Park Foraging",
+			"aliases": [],
+			"category": "foraging",
+			"discoveryId": 27,
+			"added": 1766569801295
+		},
+		"pelthunter": {
+			"prettyName": "PeltHunter",
+			"aliases": [],
+			"category": "combat",
+			"discoveryId": 28,
+			"added": 1766569827073
+		},
+		"pest_macro": {
+			"prettyName": "Pest Macro",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 29,
+			"added": 1766569831541
+		},
+		"plot_cleaner": {
+			"prettyName": "Plot Cleaner",
+			"aliases": [],
+			"category": "farming",
+			"discoveryId": 30,
+			"added": 1766569835317
+		},
+		"powder_macro": {
+			"prettyName": "Powder Macro",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 31,
+			"added": 1766569838189
+		},
+		"puff_macro": {
+			"prettyName": "Puff Macro",
+			"aliases": [],
+			"category": "dev",
+			"discoveryId": 32,
+			"added": 1766569909319
+		},
+		"scatha": {
+			"prettyName": "Scatha",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 33,
+			"added": 1766569913883
+		},
+		"scavenged_items_macro": {
+			"prettyName": "Scavenged Items Macro",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 34,
+			"added": 1766569917697
+		},
+		"slayermacro_enderman": {
+			"prettyName": "SlayerMacro - Enderman",
+			"aliases": [],
+			"category": "slayermacro",
+			"discoveryId": 35,
+			"added": 1766569924971
+		},
+		"slayermacro_spider": {
+			"prettyName": "SlayerMacro - Spider",
+			"aliases": [],
+			"category": "slayermacro",
+			"discoveryId": 36,
+			"added": 1766569929302
+		},
+		"slayermacro_sven": {
+			"prettyName": "SlayerMacro - Sven",
+			"aliases": [],
+			"category": "slayermacro",
+			"discoveryId": 37,
+			"added": 1766569934961
+		},
+		"slayermacro_zombie": {
+			"prettyName": "SlayerMacro - Zombie",
+			"aliases": [],
+			"category": "slayermacro",
+			"discoveryId": 38,
+			"added": 1766569940167
+		},
+		"sun_gecko_macro": {
+			"prettyName": "Sun Gecko Macro",
+			"aliases": [],
+			"category": "riftqol",
+			"discoveryId": 39,
+			"added": 1766569945063
+		},
+		"test_macro": {
+			"prettyName": "Test Macro",
+			"aliases": [],
+			"category": "dev",
+			"discoveryId": 40,
+			"added": 1766569949706
+		},
+		"test_class": {
+			"prettyName": "Test class",
+			"aliases": [],
+			"category": "dev",
+			"discoveryId": 41,
+			"added": 1766569952995
+		},
+		"timite_macro": {
+			"prettyName": "Timite Macro",
+			"aliases": [],
+			"category": "riftqol",
+			"discoveryId": 42,
+			"added": 1766569956965
+		},
+		"tunnelsminer": {
+			"prettyName": "TunnelsMiner",
+			"aliases": [],
+			"category": "mining",
+			"discoveryId": 43,
+			"added": 1766569961086
+		},
+		"vampire_macro": {
+			"prettyName": "Vampire Macro",
+			"aliases": [
+				"SlayerMacro - Vampire"
+			],
+			"category": "riftqol",
+			"discoveryId": 44,
+			"added": 1766569977893
+		},
+		"wilted_berberis_macro": {
+			"prettyName": "Wilted Berberis Macro",
+			"aliases": [],
+			"category": "rift",
+			"discoveryId": 45,
+			"added": 1766569983571
+		}
+	}
+}
