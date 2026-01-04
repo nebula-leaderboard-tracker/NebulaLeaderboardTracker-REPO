@@ -324,6 +324,13 @@
 			"category": "rift",
 			"discoveryId": 45,
 			"added": 1766569983571
+		},
+		"internal_mining_macro": {
+			"prettyName": "Mining Macro",
+			"aliases": [],
+			"category": "dev",
+			"discoveryId": 46,
+			"added": 1767525380161
 		}
 	}
 }
